@@ -1,0 +1,46 @@
+:root{--page:#f4f6ff;--blue:#2674ed;--ink:#171923;--muted:#858a9b;--surface:#eef1fa}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;padding:38px 18px 42px;background:var(--page);font-family:Inter,Arial,sans-serif;color:var(--ink)}
+.page{width:min(100%,850px);margin:0 auto}
+.page-heading{text-align:center;margin-bottom:24px}
+.page-heading h1{font-size:clamp(27px,5vw,39px);line-height:1.08;letter-spacing:-1px;color:#2875ed;font-weight:800;margin:0}
+.page-heading p{font-size:15px;font-weight:700;margin:8px 0 0}
+.comparison{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;align-items:start}
+.demo h2{text-align:center;font-size:16px;line-height:1.25;margin:0 0 14px;font-weight:800;min-height:40px}
+.login-card{min-height:440px;border-radius:23px;background:#edf0f8;padding:25px 23px 20px;text-align:center;box-shadow:12px 12px 24px #cfd3df,-12px -12px 24px #fff}
+.avatar{width:58px;height:58px;margin:0 auto 17px;border-radius:50%;display:grid;place-items:center;color:#303747;font-size:22px;background:#edf0f8;box-shadow:inset 5px 5px 10px #d2d6e0,inset -5px -5px 10px #fff}
+.login-card h3{font-size:20px;margin:0 0 7px;font-weight:800;letter-spacing:-.5px}
+.intro{font-size:12px;color:#858a99;margin:0 0 21px}
+.login-form{display:grid;gap:14px}
+.basic-input,.premium-input{height:49px;display:flex;align-items:center;gap:10px;padding:0 12px;text-align:left}
+.basic-input{border:1px solid #d5d9e4;border-radius:7px;background:#f8f9fd;box-shadow:inset 1px 1px 3px #dfe2eb;color:#7c8495}
+.basic-input>i,.premium-input>i{width:15px;flex:0 0 15px;font-size:14px}
+.basic-input input,.premium-input input{width:100%;min-width:0;border:0;outline:0;background:transparent;font:400 11px Inter;color:#33394a}
+input::placeholder{color:#9298a7;opacity:1}
+.password-toggle{border:0;background:transparent;padding:5px;color:#858b9b;cursor:pointer;font-size:13px}
+.form-options{display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:10px;margin-top:0}
+.remember{display:flex;align-items:center;gap:5px;color:#515766;cursor:pointer;white-space:nowrap}
+.remember input{width:14px;height:14px;margin:0;accent-color:#2875ed}
+a{color:#5376ae;text-decoration:none;font-weight:600}
+a:hover{text-decoration:underline}
+.login-button{width:100%;height:44px;border:0;border-radius:7px;color:#fff;font:700 13px Inter;cursor:pointer;transition:transform .2s,filter .2s,box-shadow .2s}
+.login-button:hover{transform:translateY(-2px);filter:brightness(1.05)}
+.basic-button{background:#2874ed;box-shadow:0 5px 10px #2874ed35}
+.signup{font-size:10px;color:#858a98;margin:22px 0 0}
+.signup a{color:#252b39}
+.form-message{min-height:14px;font-size:10px;font-weight:600;margin:8px 0 0;color:#247d4a}
+.form-message.error{color:#c34c58}
+.premium-card{background:#eef0fb;box-shadow:13px 13px 25px #cfd2e4,-13px -13px 25px #fff}
+.premium-card .avatar{color:#6b67b8;background:#eef0fb;box-shadow:inset 5px 5px 10px #d6d8e8,inset -5px -5px 10px #fff;border-radius:17px}
+.premium-form{gap:14px}
+.premium-input{border:1px solid #fff;border-radius:50px;background:linear-gradient(145deg,#e8ebf8,#f2f5ff);box-shadow:inset 6px 6px 12px #cdd1e2,inset -6px -6px 12px #fff;color:#69728a;transition:box-shadow .25s,border-color .25s}
+.premium-input:focus-within{border-color:#fff;box-shadow:inset 4px 4px 9px #cdd1e2,inset -4px -4px 9px #fff,0 0 0 3px #7c7af018}
+.premium-input .password-toggle{color:#838aa0}
+.premium-form .remember input{appearance:none;width:16px;height:16px;border-radius:5px;background:#edf0fb;box-shadow:2px 2px 5px #cdd1e1,-2px -2px 5px #fff;cursor:pointer}
+.premium-form .remember input:checked{background:linear-gradient(135deg,#49c9ff,#873cff);box-shadow:0 2px 5px #7764f455}
+.premium-form .remember input:checked:after{content:"✓";display:block;text-align:center;color:#fff;font-size:11px;line-height:16px}
+.premium-form .form-options a{color:#6755a7}
+.premium-button{height:47px;border:1px solid #fff;border-radius:50px;background:linear-gradient(105deg,#43c9ff,#497bff 48%,#9638ff);box-shadow:0 8px 15px #6b72ed4d,inset 0 2px 2px #ffffff75,inset 0 -3px 5px #5b35d545;display:flex;align-items:center;justify-content:center;gap:10px}
+.premium-button i{font-size:12px}
+footer{text-align:center;font-size:19px;line-height:1.15;font-weight:800;color:#2875ed;margin:24px 0 0}
+@media(max-width:620px){body{padding:28px 14px}.comparison{grid-template-columns:1fr;gap:25px}.login-card{min-height:0;padding:25px 23px 18px}.demo h2{min-height:0}.page{max-width:390px}footer{font-size:16px}}

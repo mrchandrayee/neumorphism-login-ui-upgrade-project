@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neumorphism Login UI Upgrade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="page-heading">
+      <h1>NEUMORPHISM LOGIN<br>UI UPGRADE</h1>
+      <p>HTML | CSS | JS</p>
+    </header>
+
+    <section class="comparison">
+      <article class="demo">
+        <h2>BASIC NEUMORPHISM<br>LOGIN UI</h2>
+        <div class="login-card basic-card">
+          <div class="avatar"><i class="fa-regular fa-user"></i></div>
+          <h3>Welcome Back</h3>
+          <p class="intro">Login to your account</p>
+          <form class="login-form" data-form="basic" novalidate>
+            <label class="basic-input">
+              <i class="fa-regular fa-envelope"></i>
+              <input type="email" name="email" placeholder="Enter your email" autocomplete="email" required>
+            </label>
+            <label class="basic-input">
+              <i class="fa-solid fa-lock"></i>
+              <input type="password" name="password" placeholder="Enter your password" autocomplete="current-password" required>
+              <button class="password-toggle" type="button" aria-label="Show password"><i class="fa-regular fa-eye-slash"></i></button>
+            </label>
+            <div class="form-options">
+              <label class="remember"><input type="checkbox" name="remember"> <span>Remember me</span></label>
+              <a href="#" class="demo-link" data-message="Password recovery demo">Forgot password?</a>
+            </div>
+            <button class="login-button basic-button" type="submit">Login</button>
+          </form>
+          <p class="signup">Don't have an account? <a href="#" class="demo-link" data-message="Sign up demo">Sign up</a></p>
+          <p class="form-message" aria-live="polite"></p>
+        </div>
+      </article>
+
+      <article class="demo">
+        <h2>PREMIUM NEUMORPHISM<br>LOGIN UI</h2>
+        <div class="login-card premium-card">
+          <div class="avatar"><i class="fa-regular fa-user"></i></div>
+          <h3>Welcome Back</h3>
+          <p class="intro">Login to your account</p>
+          <form class="login-form premium-form" data-form="premium" novalidate>
+            <label class="premium-input">
+              <i class="fa-regular fa-envelope"></i>
+              <input type="email" name="email" placeholder="Enter your email" autocomplete="email" required>
+            </label>
+            <label class="premium-input">
+              <i class="fa-solid fa-lock"></i>
+              <input type="password" name="password" placeholder="Enter your password" autocomplete="current-password" required>
+              <button class="password-toggle" type="button" aria-label="Show password"><i class="fa-regular fa-eye-slash"></i></button>
+            </label>
+            <div class="form-options">
+              <label class="remember"><input type="checkbox" name="remember"> <span>Remember me</span></label>
+              <a href="#" class="demo-link" data-message="Password recovery demo">Forgot password?</a>
+            </div>
+            <button class="login-button premium-button" type="submit"><span>Login</span><i class="fa-solid fa-arrow-right"></i></button>
+          </form>
+          <p class="signup">Don't have an account? <a href="#" class="demo-link" data-message="Sign up demo">Sign up</a></p>
+          <p class="form-message" aria-live="polite"></p>
+        </div>
+      </article>
+    </section>
+    <footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+  </main>
+  <script src="js/app.js"></script>
+</body>
+</html>
